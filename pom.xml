@@ -1438,6 +1438,7 @@
         <module>pmd-css</module>
         <module>pmd-dart</module>
         <module>pmd-doc</module>
+        <module>pmd-ecmascript</module>
         <module>pmd-fortran</module>
         <module>pmd-gherkin</module>
         <module>pmd-go</module>
@@ -1467,6 +1468,7 @@
         <module>pmd-test</module>
         <module>pmd-test-schema</module>
         <module>pmd-tsql</module>
+        <module>pmd-typescript</module>
         <module>pmd-velocity</module>
         <module>pmd-visualforce</module>
         <module>pmd-xml</module>
