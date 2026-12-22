@@ -20,7 +20,14 @@
                     <parameter>
                         <excludes combine.children="append">
                             <!-- The classes moved from here to pmd-ecmascript and pmd-typescript -->
-                            <exclude>net.sourceforge.pmd.lang.javascript.*</exclude>
+                            <exclude>net.sourceforge.pmd.lang.javascript</exclude>
+                            <exclude>net.sourceforge.pmd.lang.javascript.ast</exclude>
+                            <exclude>net.sourceforge.pmd.lang.javascript.cpd</exclude>
+                            <exclude>net.sourceforge.pmd.lang.javascript.rule</exclude>
+                            <exclude>net.sourceforge.pmd.lang.javascript.rule.bestpratices</exclude>
+                            <exclude>net.sourceforge.pmd.lang.typescript</exclude>
+                            <exclude>net.sourceforge.pmd.lang.typescript.ast</exclude>
+                            <exclude>net.sourceforge.pmd.lang.typescript.cpd</exclude>
                         </excludes>
                     </parameter>
                 </configuration>
